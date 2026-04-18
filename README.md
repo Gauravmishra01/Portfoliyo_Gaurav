@@ -10,6 +10,7 @@ Feel free to explore the code and use it for learning and inspiration.
 This project is shared for learning purposes only.
 
 Please do NOT:
+
 - Clone or replicate the full website or design
 - Repost it with minor content changes
 - Use this project for commercial/client work
@@ -27,6 +28,12 @@ Build your own version — don’t just copy.
 
 I have modified the GSAP Club plugins using trial versions.  
 ⚠️ Note: Trial plugins cannot be used for production or hosting.
+
+### Run locally
+
+1. Install dependencies with `npm install`
+2. Start the app with `npm start`
+3. If dependency installation fails on the GSAP registry, delete `package-lock.json` and reinstall so npm resolves `@gsap/react` from the public registry
 
 For official GSAP Club plugins, refer here:  
 https://gsap.com/docs/v3/Installation/
@@ -62,4 +69,3 @@ Any usage, extraction, or redistribution of that avatar from my live website is 
 This project is licensed under the Personal Portfolio License (PPL) v1.0.
 
 See the LICENSE file for full details
-
